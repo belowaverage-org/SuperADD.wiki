@@ -6,7 +6,7 @@
       <expression type="SMS_TaskSequence_VariableConditionExpression">
         <variable name="Variable">JoinDomain</variable>
         <variable name="Operator">notEquals</variable>
-        <variable name="Value"></variable>
+        <variable name="Value">""</variable>
       </expression>
     </condition>
     <step type="SMS_TaskSequence_SetVariableAction" name="Set DelayJoinDomain" description="" disable="false" continueOnError="false" successCodeList="0 3010">
