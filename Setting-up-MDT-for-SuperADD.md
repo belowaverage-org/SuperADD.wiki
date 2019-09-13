@@ -12,12 +12,4 @@
 
 5. Copy SuperADD.exe to your Deployment Share in a folder at the root called SuperADD. (e.g %DeploymentShare%\SuperADD\SuperADD.exe)
 
-6. Download SuperADDServer from [here](https://github.com/belowaverage-org/SuperADDServer/releases).
-
-7. Copy SuperADDServer to a server or PC that has network access to both the Active Directory domain and the clients you are going to deploy.
-
-8. Extract and run the included vc_redist.x64.exe file.
-
-9. Run the SuperADDServer.bat
-
-10. Configure your SuperADD.xml file on the deployment share. (If there is not XML file, run SuperADD.exe to generate one)
+6. Configure your SuperADD.xml file on the deployment share. (If there is not XML file, run SuperADD.exe to generate one)
