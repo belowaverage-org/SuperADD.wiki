@@ -1,6 +1,6 @@
 ### First Steps:
 
-* Download this [file](https://github.com/belowaverage-org/SuperADD/blob/master/Scripts/Add-Computer.ps1)
+* Download this [file](https://github.com/belowaverage-org/SuperADD/blob/master/Scripts/Add-Computer.ps1).
 * Place the Add-Computer.ps1 file in the SuperADD Directory in your Deployment Share.
 
 ### Paste this code in ts.xml after the SuperADD sequence group.
