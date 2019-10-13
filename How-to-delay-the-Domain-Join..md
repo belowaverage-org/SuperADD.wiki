@@ -1,3 +1,8 @@
+### First Steps:
+
+* Download this [file](https://github.com/belowaverage-org/SuperADD/blob/master/Scripts/Add-Computer.ps1)
+* Place the Add-Computer.ps1 file in the SuperADD Directory in your Deployment Share.
+
 ### Paste this code in ts.xml after the SuperADD sequence group.
 ```xml
 <group expand="true" name="SuperADD - Delay Domain Join" description="This group will decide weather or not to delay a domain join based on SuperADD's outcome." disable="false" continueOnError="false">
@@ -31,3 +36,7 @@
   <condition></condition>
 </step>
 ```
+
+### Don't Forget
+
+* Double check the ScriptName in the XML above to make sure the path is correct.
